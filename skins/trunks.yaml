@@ -1,0 +1,111 @@
+# -----------------------------------------------------------------------------
+# K9s Trunks Skin
+# Based on Trunks from Dragon Ball - Purple hair, blue jacket, and sword
+# Modern and sharp color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#e8e8ff"
+background: &background "#1a1820"
+current_line: &current_line "#e8e8ff"
+selection: &selection "#2a2240"
+comment: &comment "#3a3250"
+purple: &purple "#cc66ff"
+dark_purple: &dark_purple "#6633bb"
+blue: &blue "#3399ff"
+dark_blue: &dark_blue "#1166cc"
+silver: &silver "#ccccdd"
+cyan: &cyan "#00ffdd"
+white: &white "#ffffff"
+red: &red "#ff5555"
+green: &green "#66ff99"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *purple
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *blue
+  info:
+    fgColor: *purple
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *purple
+    numKeyColor: *blue
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *blue
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *purple
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_blue
+      focusColor: *purple
+    menu:
+      fgColor: *foreground
+      keyColor: *purple
+      numKeyColor: *blue
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *purple
+    status:
+      newColor: *cyan
+      modifyColor: *blue
+      addColor: *green
+      errorColor: *red
+      highlightColor: *purple
+      killColor: *red
+      completedColor: *silver
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *purple
+      counterColor: *blue
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *purple
+        - *blue
+        - *cyan
+      defaultChartColors:
+        - *purple
+        - *blue
+        - *cyan
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *purple
+      header:
+        fgColor: *blue
+        bgColor: *comment
+        sorterColor: *silver
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *purple
+      graphicColor: *blue
+      showIcons: false
+    yaml:
+      keyColor: *purple
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *purple
+        bgColor: *background

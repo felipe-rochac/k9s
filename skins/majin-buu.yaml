@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Majin Buu Skin
+# Based on Majin Buu from Dragon Ball - Pink magical being
+# Playful and vibrant color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#ffffff"
+background: &background "#2a1a3e"
+current_line: &current_line "#ffffff"
+selection: &selection "#3a2a5e"
+comment: &comment "#4a3a6e"
+pink: &pink "#ff66cc"
+hot_pink: &hot_pink "#ff00aa"
+white: &white "#ffffff"
+cyan: &cyan "#00ffff"
+magenta: &magenta "#ff33ff"
+red: &red "#ff4444"
+yellow: &yellow "#ffff00"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *pink
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *magenta
+  info:
+    fgColor: *pink
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *pink
+    numKeyColor: *magenta
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *pink
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *magenta
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *hot_pink
+      focusColor: *pink
+    menu:
+      fgColor: *foreground
+      keyColor: *pink
+      numKeyColor: *magenta
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *pink
+    status:
+      newColor: *cyan
+      modifyColor: *pink
+      addColor: *yellow
+      errorColor: *red
+      highlightColor: *magenta
+      killColor: *red
+      completedColor: *white
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *pink
+      counterColor: *magenta
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *pink
+        - *magenta
+        - *cyan
+      defaultChartColors:
+        - *pink
+        - *magenta
+        - *cyan
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *pink
+      header:
+        fgColor: *magenta
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *pink
+      graphicColor: *magenta
+      showIcons: false
+    yaml:
+      keyColor: *pink
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *pink
+        bgColor: *background

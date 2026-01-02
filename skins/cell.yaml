@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Cell Skin
+# Based on Cell from Dragon Ball - Green bio-engineered android
+# Sleek and menacing with purple accents
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#e8e8e8"
+background: &background "#1a2e1a"
+current_line: &current_line "#e8e8e8"
+selection: &selection "#2a4e2a"
+comment: &comment "#3a5e3a"
+green: &green "#44ff44"
+dark_green: &dark_green "#227722"
+purple: &purple "#bb66ff"
+cyan: &cyan "#00ffdd"
+yellow: &yellow "#ffff00"
+red: &red "#ff3333"
+white: &white "#ffffff"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *green
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *purple
+  info:
+    fgColor: *green
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *green
+    numKeyColor: *purple
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *green
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *purple
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_green
+      focusColor: *green
+    menu:
+      fgColor: *foreground
+      keyColor: *green
+      numKeyColor: *purple
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *green
+    status:
+      newColor: *cyan
+      modifyColor: *green
+      addColor: *yellow
+      errorColor: *red
+      highlightColor: *purple
+      killColor: *red
+      completedColor: *white
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *green
+      counterColor: *purple
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *green
+        - *purple
+        - *cyan
+      defaultChartColors:
+        - *green
+        - *purple
+        - *cyan
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *green
+      header:
+        fgColor: *purple
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *green
+      graphicColor: *purple
+      showIcons: false
+    yaml:
+      keyColor: *green
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *green
+        bgColor: *background

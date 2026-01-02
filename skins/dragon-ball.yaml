@@ -1,0 +1,110 @@
+# -----------------------------------------------------------------------------
+# K9s Dragon Ball Skin
+# Based on the iconic colors from Dragon Ball
+# Orange - Goku's Gi, Blue - Vegeta's Armor, Yellow - Super Saiyan
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#ffffff"
+background: &background "#1a1a2e"
+current_line: &current_line "#ffffff"
+selection: &selection "#16213e"
+comment: &comment "#0f3460"
+orange: &orange "#ff8800"
+yellow: &yellow "#ffd700"
+blue: &blue "#0066ff"
+purple: &purple "#9933ff"
+cyan: &cyan "#00ddff"
+green: &green "#33ff33"
+red: &red "#ff3333"
+dark_orange: &dark_orange "#cc6600"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *orange
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *yellow
+  info:
+    fgColor: *yellow
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *orange
+    numKeyColor: *blue
+    sectionColor: *green
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *orange
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *yellow
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *blue
+      focusColor: *orange
+    menu:
+      fgColor: *foreground
+      keyColor: *orange
+      numKeyColor: *yellow
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *orange
+    status:
+      newColor: *cyan
+      modifyColor: *blue
+      addColor: *green
+      errorColor: *red
+      highlightColor: *yellow
+      killColor: *red
+      completedColor: *dark_orange
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *orange
+      counterColor: *yellow
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *orange
+        - *yellow
+        - *blue
+      defaultChartColors:
+        - *orange
+        - *yellow
+        - *blue
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *orange
+      header:
+        fgColor: *yellow
+        bgColor: *comment
+        sorterColor: *blue
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *orange
+      graphicColor: *blue
+      showIcons: false
+    yaml:
+      keyColor: *yellow
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *orange
+        bgColor: *background

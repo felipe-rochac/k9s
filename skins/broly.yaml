@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Broly Skin
+# Based on Broly from Dragon Ball - Green legendary super saiyan
+# Powerful and primal color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#e0e0e0"
+background: &background "#1a2e1a"
+current_line: &current_line "#e0e0e0"
+selection: &selection "#2a4e2a"
+comment: &comment "#3a5e3a"
+green: &green "#00ff00"
+dark_green: &dark_green "#00aa00"
+lime: &lime "#88ff00"
+cyan: &cyan "#00ffdd"
+yellow: &yellow "#ffff00"
+red: &red "#ff5555"
+white: &white "#ffffff"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *green
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *lime
+  info:
+    fgColor: *green
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *green
+    numKeyColor: *lime
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *green
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *lime
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_green
+      focusColor: *green
+    menu:
+      fgColor: *foreground
+      keyColor: *green
+      numKeyColor: *lime
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *green
+    status:
+      newColor: *cyan
+      modifyColor: *green
+      addColor: *lime
+      errorColor: *red
+      highlightColor: *yellow
+      killColor: *red
+      completedColor: *white
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *green
+      counterColor: *lime
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *green
+        - *lime
+        - *cyan
+      defaultChartColors:
+        - *green
+        - *lime
+        - *cyan
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *green
+      header:
+        fgColor: *lime
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *green
+      graphicColor: *lime
+      showIcons: false
+    yaml:
+      keyColor: *green
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *green
+        bgColor: *background

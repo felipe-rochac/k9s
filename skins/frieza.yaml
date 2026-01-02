@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Frieza Skin
+# Based on Frieza from Dragon Ball - Purple/White armor, galactic emperor
+# Sleek and menacing color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#f0f0f0"
+background: &background "#1a0f2e"
+current_line: &current_line "#f0f0f0"
+selection: &selection "#2a1a4e"
+comment: &comment "#3a2a5e"
+purple: &purple "#dd66ff"
+dark_purple: &dark_purple "#883388"
+white: &white "#ffffff"
+cyan: &cyan "#00ffff"
+pink: &pink "#ff66cc"
+red: &red "#ff2244"
+gold: &gold "#ffbb00"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *purple
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *pink
+  info:
+    fgColor: *cyan
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *purple
+    numKeyColor: *pink
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *purple
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *pink
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_purple
+      focusColor: *purple
+    menu:
+      fgColor: *foreground
+      keyColor: *purple
+      numKeyColor: *pink
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *purple
+    status:
+      newColor: *cyan
+      modifyColor: *purple
+      addColor: *pink
+      errorColor: *red
+      highlightColor: *pink
+      killColor: *red
+      completedColor: *gold
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *purple
+      counterColor: *pink
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *purple
+        - *pink
+        - *cyan
+      defaultChartColors:
+        - *purple
+        - *pink
+        - *cyan
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *purple
+      header:
+        fgColor: *pink
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *purple
+      graphicColor: *pink
+      showIcons: false
+    yaml:
+      keyColor: *purple
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *purple
+        bgColor: *background

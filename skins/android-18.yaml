@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Android 18 Skin
+# Based on Android 18 from Dragon Ball - Blue/White cyborg aesthetic
+# Cool and precise color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#e8f0ff"
+background: &background "#1a2a3e"
+current_line: &current_line "#e8f0ff"
+selection: &selection "#2a3a5e"
+comment: &comment "#3a4a6e"
+blue: &blue "#4499ff"
+light_blue: &light_blue "#88ccff"
+cyan: &cyan "#00ddff"
+white: &white "#ffffff"
+silver: &silver "#ccddee"
+red: &red "#ff5555"
+green: &green "#55ff88"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *light_blue
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *cyan
+  info:
+    fgColor: *light_blue
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *blue
+    numKeyColor: *cyan
+    sectionColor: *light_blue
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *blue
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *light_blue
+    labelFgColor: *cyan
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *blue
+      focusColor: *light_blue
+    menu:
+      fgColor: *foreground
+      keyColor: *blue
+      numKeyColor: *cyan
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *light_blue
+    status:
+      newColor: *cyan
+      modifyColor: *blue
+      addColor: *green
+      errorColor: *red
+      highlightColor: *light_blue
+      killColor: *red
+      completedColor: *silver
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *light_blue
+      counterColor: *cyan
+      filterColor: *blue
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *blue
+        - *cyan
+        - *light_blue
+      defaultChartColors:
+        - *blue
+        - *cyan
+        - *light_blue
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *light_blue
+      header:
+        fgColor: *blue
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *light_blue
+      graphicColor: *cyan
+      showIcons: false
+    yaml:
+      keyColor: *blue
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *light_blue
+        bgColor: *background

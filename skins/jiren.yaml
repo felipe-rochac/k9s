@@ -1,0 +1,110 @@
+# -----------------------------------------------------------------------------
+# K9s Jiren Skin
+# Based on Jiren from Dragon Ball Super - Gray/Dark with purple energy
+# Powerful and mysterious god of destruction candidate
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#f0f0f0"
+background: &background "#0f0f0f"
+current_line: &current_line "#f0f0f0"
+selection: &selection "#1f1f2f"
+comment: &comment "#2a2a3a"
+gray: &gray "#999999"
+dark_gray: &dark_gray "#333333"
+red: &red "#ff3333"
+dark_red: &dark_red "#aa1111"
+white: &white "#ffffff"
+gold: &gold "#ffaa00"
+cyan: &cyan "#00ffff"
+blue: &blue "#3366ff"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *red
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *gold
+  info:
+    fgColor: *red
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *red
+    numKeyColor: *gold
+    sectionColor: *white
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *red
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *gold
+    labelFgColor: *white
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_gray
+      focusColor: *red
+    menu:
+      fgColor: *foreground
+      keyColor: *red
+      numKeyColor: *gold
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *red
+    status:
+      newColor: *white
+      modifyColor: *red
+      addColor: *gold
+      errorColor: *dark_red
+      highlightColor: *gold
+      killColor: *dark_red
+      completedColor: *gray
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *red
+      counterColor: *gold
+      filterColor: *white
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *red
+        - *gold
+        - *white
+      defaultChartColors:
+        - *red
+        - *gold
+        - *white
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *red
+      header:
+        fgColor: *gold
+        bgColor: *comment
+        sorterColor: *white
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *red
+      graphicColor: *gold
+      showIcons: false
+    yaml:
+      keyColor: *red
+      colonColor: *white
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *red
+        bgColor: *background

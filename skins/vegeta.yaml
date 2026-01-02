@@ -1,0 +1,109 @@
+# -----------------------------------------------------------------------------
+# K9s Vegeta Skin
+# Based on Vegeta from Dragon Ball - Blue armor, proud and royal
+# Powerful and commanding color scheme
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#ffffff"
+background: &background "#0f1a2e"
+current_line: &current_line "#ffffff"
+selection: &selection "#1a2a4e"
+comment: &comment "#2a3a5e"
+blue: &blue "#0088ff"
+dark_blue: &dark_blue "#0055aa"
+white: &white "#ffffff"
+cyan: &cyan "#00ddff"
+gold: &gold "#ffdd00"
+red: &red "#ff3333"
+purple: &purple "#bb66ff"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *blue
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *gold
+  info:
+    fgColor: *cyan
+    sectionColor: *foreground
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *blue
+    numKeyColor: *gold
+    sectionColor: *cyan
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *blue
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *cyan
+    labelFgColor: *gold
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *dark_blue
+      focusColor: *blue
+    menu:
+      fgColor: *foreground
+      keyColor: *blue
+      numKeyColor: *gold
+    crumbs:
+      fgColor: *foreground
+      bgColor: *comment
+      activeColor: *blue
+    status:
+      newColor: *cyan
+      modifyColor: *blue
+      addColor: *gold
+      errorColor: *red
+      highlightColor: *cyan
+      killColor: *red
+      completedColor: *purple
+    title:
+      fgColor: *foreground
+      bgColor: *background
+      highlightColor: *blue
+      counterColor: *gold
+      filterColor: *cyan
+  views:
+    charts:
+      bgColor: *background
+      defaultDialColors:
+        - *blue
+        - *cyan
+        - *gold
+      defaultChartColors:
+        - *blue
+        - *cyan
+        - *gold
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *background
+      cursorBgColor: *blue
+      header:
+        fgColor: *gold
+        bgColor: *comment
+        sorterColor: *cyan
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *blue
+      graphicColor: *cyan
+      showIcons: false
+    yaml:
+      keyColor: *blue
+      colonColor: *cyan
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *blue
+        bgColor: *background
